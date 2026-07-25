@@ -34,9 +34,9 @@
 
       h1 { margin: 0 0 12px; font-size: clamp(2rem, 3vw, 2.8rem); }
       p { line-height: 1.7; color: #d8eef8; }
+      .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
       a {
         display: inline-block;
-        margin-top: 16px;
         padding: 12px 18px;
         border-radius: 999px;
         background: linear-gradient(90deg, #10b6d0, #0a91ad);
@@ -44,13 +44,22 @@
         text-decoration: none;
         font-weight: 700;
       }
+      .secondary {
+        background: rgba(255,255,255,0.12);
+        border: 1px solid rgba(255,255,255,0.16);
+      }
     </style>
   </head>
   <body>
     <main class="card">
       <h1>Factigent design theme gallery</h1>
       <p>A fresh alternate version of the Factigent experience is now available with multiple colour theme suggestions for product, marketing, and admin-focused layouts.</p>
-      <a href="theme-suggestions.html">Open the theme showcase</a>
+      <div class="links">
+        <a href="theme-suggestions.html">Open the theme showcase</a>
+        <a class="secondary" href="erp.html">ERP</a>
+        <a class="secondary" href="fi.html">FI</a>
+        <a class="secondary" href="pred-maintenance.html">Predictive Maintenance</a>
+      </div>
     </main>
   </body>
 </html>
